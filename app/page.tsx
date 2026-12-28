@@ -21,7 +21,7 @@ const B = {
 
 const METRICS = [
   { value: "$20MM+", label: "Revenue Under Management", context: "Fortune 1000 Digital Transformations" },
-  { value: "20%", label: "Profit Margin Improvement", context: "Under Armour Platform Restructure" },
+  { value: "70%", label: "Profit Margin, Up From 46%", context: "Under Armour Delivery Restructure" },
   { value: "$1M", label: "Operational Cost Savings", context: "Lowe's CRM Implementation" },
   { value: "10%", label: "Delivery Cost Reduction", context: "Cross-Platform Efficiency Gains" },
   { value: "3x", label: "Promotion Velocity", context: "Three Promotions in Six Months via LIFT" },
@@ -65,7 +65,7 @@ const AWARDS = [
 
 const TIMELINE = [
   { period: "2020 to 2025", role: "Global Chief Culture Officer", org: "Merkle / Dentsu", highlight: "Built the first global culture and inclusion function from zero. $12MM budget over five years. 16,000+ employees across Americas, EMEA, and APAC. Established workforce analytics frameworks, talent development programs, and regional operating models." },
-  { period: "2011 to 2020", role: "Senior Director & Delivery Engagement Leader", org: "Merkle", highlight: "Led $20MM+ in digital transformations. Improved profit margins 20%, reduced delivery costs 10%, recovered 18% revenue growth. 4 promotions in tenure." },
+  { period: "2011 to 2020", role: "Senior Director & Delivery Engagement Leader", org: "Merkle", highlight: "Led $20MM+ in digital transformations. Grew Under Armour profit margins from 46% to 70%, reduced delivery costs 10%, recovered 18% revenue growth. 4 promotions in tenure." },
   { period: "2007 to 2011", role: "Associate Program Manager", org: "Merkle", highlight: "Transformed underperforming $250M P&G marketing platform. Grew revenue 18%, profitability 27%. Reduced system downtime from 18 hours to 4 to 6 hours." },
   { period: "2000 to 2007", role: "Manager & Senior Consultant", org: "Capgemini Ernst & Young", highlight: "Led engagements valued up to $30M across telecom, media, entertainment, and health sciences. 2 promotions based on top line financial performance." },
 ];
@@ -176,7 +176,7 @@ function Hero() {
           {/* Financial proof statements */}
           <div style={{ display: "flex", gap: "36px", flexWrap: "wrap", opacity: on ? 1 : 0, transition: `opacity 0.8s ease 1.3s` }}>
             {[
-              "20% profit margin improvement at Under Armour",
+              "Profit margins grown from 46% to 70% at Under Armour",
               "$1M in operational savings at Lowe's",
               "18% revenue recovery on $250M P&G platform",
             ].map((p, i) => (
