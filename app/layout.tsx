@@ -4,15 +4,15 @@ import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 
 export const metadata: Metadata = {
-  title: "Kirt Morris | People Operations & Talent Strategy Executive",
+  title: "Kirt Morris, SPHR | People Operations & Talent Strategy Executive",
   description:
-    "People operations executive with 25+ years bridging enterprise technology delivery and global people strategy in professional services. Building workforce analytics, talent systems, and operational infrastructure at scale.",
+    "SPHR certified people operations executive with 25 years in enterprise technology delivery, workforce analytics, and global people leadership.",
   keywords:
-    "Kirt Morris, People Operations, Talent Strategy, Workforce Analytics, Professional Services, VP People Operations, HRIS, Workday, Organizational Design, Talent Systems",
+    "Kirt Morris, SPHR, People Operations, Talent Strategy, Workforce Analytics, Professional Services, VP People Operations, HRIS, Workday, Organizational Design, Talent Systems",
   openGraph: {
-    title: "Kirt Morris | People Operations & Talent Strategy Executive",
+    title: "Kirt Morris, SPHR | People Operations & Talent Strategy Executive",
     description:
-      "I build the talent infrastructure that scaling professional services firms need. 25+ years bridging enterprise technology delivery and global people strategy.",
+      "I build the talent infrastructure that scaling professional services firms need. SPHR certified, with 25+ years bridging enterprise technology delivery and global people strategy.",
     type: "website",
   },
 };
