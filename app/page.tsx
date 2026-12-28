@@ -64,7 +64,7 @@ const AWARDS = [
 ];
 
 const TIMELINE = [
-  { period: "2020 to Present", role: "Global Chief Culture Officer", org: "Merkle / Dentsu", highlight: "Built global DEI people operations function from zero. $12MM budget over five years. 16,000+ employees across Americas, EMEA, and APAC. Established workforce analytics frameworks, talent development programs, and regional operating models." },
+  { period: "2020 to 2025", role: "Global Chief Culture Officer", org: "Merkle / Dentsu", highlight: "Built the first global culture and inclusion function from zero. $12MM budget over five years. 16,000+ employees across Americas, EMEA, and APAC. Established workforce analytics frameworks, talent development programs, and regional operating models." },
   { period: "2011 to 2020", role: "Senior Director & Delivery Engagement Leader", org: "Merkle", highlight: "Led $20MM+ in digital transformations. Improved profit margins 20%, reduced delivery costs 10%, recovered 18% revenue growth. 4 promotions in tenure." },
   { period: "2007 to 2011", role: "Associate Program Manager", org: "Merkle", highlight: "Transformed underperforming $250M P&G marketing platform. Grew revenue 18%, profitability 27%. Reduced system downtime from 18 hours to 4 to 6 hours." },
   { period: "2000 to 2007", role: "Manager & Senior Consultant", org: "Capgemini Ernst & Young", highlight: "Led engagements valued up to $30M across telecom, media, entertainment, and health sciences. 2 promotions based on top line financial performance." },
@@ -154,7 +154,7 @@ function Hero() {
           <div style={{ width: on ? "50px" : "0px", height: "2px", background: B.gold, marginBottom: "28px", transition: t(0.4) }} />
 
           <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "13px", fontWeight: 500, letterSpacing: "0.22em", textTransform: "uppercase", color: B.gold, marginBottom: "8px", opacity: on ? 1 : 0, transition: t(0.6) }}>
-            People Operations & Talent Strategy Executive
+            People Operations & Talent Strategy Executive, SPHR
           </p>
           <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "12px", letterSpacing: "0.08em", color: B.steel, marginBottom: "20px", opacity: on ? 1 : 0, transition: t(0.65) }}>
             People Operations · Workforce Analytics · Talent Systems · Professional Services
@@ -169,7 +169,7 @@ function Hero() {
           {/* 3-line executive summary */}
           <div style={{ borderLeft: `2px solid ${B.gold}44`, paddingLeft: "20px", marginBottom: "40px", opacity: on ? 1 : 0, transition: t(1.0) }}>
             <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "16px", lineHeight: 1.75, color: B.silver }}>
-              People operations executive with 25+ years bridging enterprise technology delivery and global people strategy in professional services. I build workforce analytics infrastructure, scalable talent programs, and operational systems for organizations that are growing faster than their people function can support. At Merkle (16,000 employees, professional services), I created the first global DEI people function from zero: $12MM budget, three regions, 11 Employee Resource Groups, and measurement frameworks that connected every talent investment to a financial outcome.
+              SPHR certified people operations executive with 25 years across enterprise technology delivery and global people leadership. At Merkle, I built the first global culture and inclusion function from zero, supporting 16,000 employees across three regions with a $12MM budget over five years. I build the workforce analytics, talent programs, and operating systems that growing companies need.
             </p>
           </div>
 
@@ -257,7 +257,10 @@ function About() {
                 Most people leaders come from HR. I came from enterprise technology delivery. For 20 years, I led data management and platform implementations for Fortune 1000 clients at Capgemini Ernst & Young and Merkle, managing programs valued at up to $20M. I learned where decisions stall, where talent gaps show up in the data, and where workforce investments fail to produce returns.
               </p>
               <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "15px", lineHeight: 1.8, color: B.slate, marginBottom: "22px" }}>
-                When I moved into people leadership at Merkle, I brought that implementation discipline with me. I built the first global DEI people function from zero, serving 16,000+ employees across the Americas, EMEA, and APAC with a $12MM budget over five years. I stood up 11 Employee Resource Groups, a 1,300-person champion network, workforce analytics frameworks using Workday, and development programs that produced three internal promotions within six months. I am focused on VP/SVP people operations roles at mid-market and larger professional services firms that are scaling and need someone to build the talent infrastructure that matches their growth.
+                In October 2026, I earned my SPHR from HRCI. It adds a senior HR credential to two decades of technology delivery.
+              </p>
+              <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "15px", lineHeight: 1.8, color: B.slate, marginBottom: "22px" }}>
+                When I moved into people leadership at Merkle, I brought that implementation discipline with me. I built the first global culture and inclusion function from zero, serving 16,000+ employees across the Americas, EMEA, and APAC with a $12MM budget over five years. I stood up 11 Employee Resource Groups, a 1,300-person champion network, workforce analytics frameworks using Workday, and development programs that produced three internal promotions within six months. I am focused on VP/SVP people operations roles at mid-market and larger professional services firms that are scaling and need someone to build the talent infrastructure that matches their growth.
               </p>
               <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "15px", lineHeight: 1.8, color: B.slate, marginBottom: "22px" }}>
                 Every company I speak with is wrestling with the same question: how do we leverage the power of AI while retaining and developing the people who matter most? Most HR professionals lack the technical fluency to answer that question. Most technologists lack the people sensitivity. I bring both, along with quantitative frameworks that translate workforce investments into language the CFO respects and the CHRO can execute.
@@ -515,9 +518,10 @@ function Resume() {
 
         <FadeIn delay={500}>
           <div style={{ marginTop: "56px", padding: "36px", background: B.cream, border: `1px solid ${B.silver}33` }}>
-            <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "11px", letterSpacing: "0.15em", textTransform: "uppercase", color: B.gold, marginBottom: "18px" }}>Education & Executive Development</p>
+            <p style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "11px", letterSpacing: "0.15em", textTransform: "uppercase", color: B.gold, marginBottom: "18px" }}>Education & Credentials</p>
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "14px" }} className="edugrid">
               {[
+                "SPHR, Senior Professional in Human Resources, HRCI (2026)",
                 "M.S. Computer Information Systems, University of Phoenix",
                 "B.S. Computer Science, University of Maryland",
                 "Harvard: Building Organizational Cultures",
@@ -525,7 +529,7 @@ function Resume() {
                 "Georgetown: Certificate in DEI",
                 "McKinsey: Connected Leaders Academy",
                 "Duke: Building Financial Acumen",
-                "PMP Certified, Project Management Institute",
+                "PMP, held 10+ years (lapsed), Project Management Institute",
               ].map((e, i) => (
                 <p key={i} style={{ fontFamily: "'DM Sans', sans-serif", fontSize: "13px", color: B.slate, display: "flex", alignItems: "flex-start", gap: "8px" }}>
                   <span style={{ color: B.gold, fontSize: "7px", marginTop: "6px", flexShrink: 0 }}>◆</span>{e}
